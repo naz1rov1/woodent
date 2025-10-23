@@ -1,7 +1,7 @@
 import heart from "../assets/heart.png";
 import trees from "../assets/trees.png";
 import box from "../assets/box.png";
-import vector from "../assets/vector.png";
+import vector from "../assets/Vector.png";
 import iconOffice from "../assets/iconOffice.png";
 
 import React from "react";
